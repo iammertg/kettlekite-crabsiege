@@ -11,4 +11,5 @@ Site for Crab Siege: Island Defense, a Kettlekite game. Served by GitHub Pages f
   - `crabs/*.webp`: the game's own models rendered in Blender (transparent, 420 px); Runner and Bomber are drawn the way the game draws them. The crab cards' lines are the ones the game shows.
   - `watchtower.webp`, `cannon.webp`, `gate.webp`, `boilingpot.webp`: the defences, rendered the same way (560 px tall).
   - `og.jpg`: a 1200x630 share card (the title, the film's poster in the phone, five crabs) made from these files. `sundae-icon.png`, `vanity-icon.png`: the sister games' icons.
-- Keep `privacy.html` in step with the App Store privacy details (Data Not Collected): update it before a version that changes what the game handles ships.
+- Keep `privacy.html` in step with the App Store privacy details and Google Play's Data safety form: update it before a version that changes what the game handles ships. Play's Data safety form links to its deletion section, `/privacy#delete`; keep that id.
+- `app-ads.txt` names the AdMob publisher allowed to sell the game's ad space (the same line as `kettlekite.com/app-ads.txt`). AdMob reads it from the developer website the store listings give, this site's root.

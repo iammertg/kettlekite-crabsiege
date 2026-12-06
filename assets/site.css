@@ -24,6 +24,9 @@ a, button { touch-action: manipulation; }
 .foot a { display: inline-block; padding-block: 12px; margin-block: -12px; }
 .nav a[aria-current="page"] { color: var(--ivory); }
 
+/* A heading reached by its link (/privacy#delete, which Google Play's Data safety form links to) clears the fixed bar */
+.doc [id] { scroll-margin-top: 5.5rem; }
+
 /* Trick pictures stay square: a height attribute must not beat the aspect ratio */
 .trick img { height: auto; }
 

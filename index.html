@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="/assets/kk.css">
 <link rel="stylesheet" href="/assets/game.css">
 <link rel="stylesheet" href="/assets/theme.css">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=95173c07">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -60,11 +60,8 @@
   .sisters { display: grid; gap: 1rem; margin: clamp(5rem, 11vw, 9rem) 0 clamp(4rem, 8vw, 6rem); }
   .sisters .sister { margin: 0; }
   @media (max-width: 860px) {
-    /* phones: two crabs in each gutter beside the phone, clear of its pause button; the rest wait in the crab cards */
-    .g-scene .float:nth-child(1) { --x: 1% !important; --y: 44% !important; }
-    .g-scene .float:nth-child(2) { --x: 3% !important; --y: 22% !important; }
-    .g-scene .float:nth-child(4) { --x: 85% !important; --y: 66% !important; }
-    .g-scene .float:nth-child(5) { --x: 82% !important; --y: 46% !important; }
+    /* phones: two crabs in each column beside the phone (their places are in their styles, site.css sets them), the
+       right pair below the film's pause button; the rest wait in the crab cards */
     .g-scene .float:nth-child(3), .g-scene .float:nth-child(6), .g-scene .float:nth-child(7) { display: none; }
     .crabs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
     .crab { padding: 1rem 1rem 1.2rem; border-radius: 22px; }
@@ -89,11 +86,11 @@
   <section class="g-hero">
     <h1 class="g-name" translate="no">Crab Siege</h1>
     <div class="g-scene" aria-hidden="true">
-      <img class="float" src="/assets/media/crabs/kingcrab.webp" width="420" height="368" alt="" style="--x:5%;--y:42%;--w:14%;--d:1.1;--r:-8deg">
-      <img class="float" src="/assets/media/crabs/leaper.webp" width="420" height="379" alt="" style="--x:20%;--y:37%;--w:7%;--d:1.6;--r:-16deg">
+      <img class="float" src="/assets/media/crabs/kingcrab.webp" width="420" height="368" alt="" style="--x:5%;--y:42%;--w:14%;--d:1.1;--r:-8deg;--side:0;--sx:0.5;--sy:0.615;--sw:0.8;--sr:-4deg">
+      <img class="float" src="/assets/media/crabs/leaper.webp" width="420" height="379" alt="" style="--x:20%;--y:37%;--w:7%;--d:1.6;--r:-16deg;--side:0;--sx:0.5;--sy:0.252;--sw:0.66;--sr:-10deg">
       <img class="float" src="/assets/media/crabs/hermitcrab.webp" width="420" height="496" alt="" style="--x:26%;--y:58%;--w:7%;--d:0.7;--r:12deg">
-      <img class="float" src="/assets/media/crabs/bomber.webp" width="420" height="577" alt="" style="--x:66%;--y:44%;--w:6.5%;--d:0.8;--r:10deg">
-      <img class="float" src="/assets/media/crabs/runner.webp" width="420" height="300" alt="" style="--x:82%;--y:31%;--w:9%;--d:1.5;--r:-6deg">
+      <img class="float" src="/assets/media/crabs/bomber.webp" width="420" height="577" alt="" style="--x:66%;--y:44%;--w:6.5%;--d:0.8;--r:10deg;--side:1;--sx:0.5;--sy:0.625;--sw:0.66;--sr:8deg">
+      <img class="float" src="/assets/media/crabs/runner.webp" width="420" height="300" alt="" style="--x:82%;--y:31%;--w:9%;--d:1.5;--r:-6deg;--side:1;--sx:0.5;--sy:0.323;--sw:0.8;--sr:-6deg">
       <img class="float" src="/assets/media/crabs/swarm.webp" width="420" height="298" alt="" style="--x:75%;--y:60%;--w:7%;--d:1.2;--r:18deg">
       <img class="float" src="/assets/media/crabs/crab.webp" width="420" height="300" alt="" style="--x:90%;--y:48%;--w:6%;--d:0.6;--r:-20deg">
     </div>

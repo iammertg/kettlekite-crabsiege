@@ -66,6 +66,31 @@ a.btn:active, .store-badge:active { transform: scale(0.97); }
   .g-scene { inset: 0 0 auto 0; height: 64%; }
 }
 
+/* Phones: every piece stands whole in a column beside the handset, none behind it and none past the screen's edge
+   (Mert, 2026-12-11, on Sundae Jam's site: the orange scoop was cut off at the edge; the same held here).
+   A piece's phone place, in its style: --side (0 left, 1 right), --sx (its centre across the column, 0-1), --sy (its top,
+   as a share of the column's height), --sw (its width, in columns) and --sr (its tilt). A column is the room
+   between the handset and the screen's edge; on a tablet the pieces stop growing at the size they have on a big phone.
+   Higher pieces lift faster as the page scrolls, so a column opens up instead of closing, and they bob less, so
+   neighbours never touch. A piece with no phone place keeps the shared one. */
+@media (max-width: 860px) {
+  .g-hero {
+    --pw: min(52vw, 230px); --col: calc((100% - var(--pw)) / 2);
+    --t0: max(9.6rem, 5.6rem + 15.6vw);                            /* the handset's top, or below the name where it reaches lower */
+    --span: calc(9.6rem + var(--pw) * 2.177 - var(--t0));          /* from there to the handset's foot */
+    --cu: min(var(--col), var(--span) * 0.2117);                   /* a column's width, kept in proportion to its height */
+  }
+  .g-scene .float[style*="--sy"] {
+    left: calc(var(--side) * (100% - var(--col)) + var(--sx) * var(--col) - var(--sw) * var(--cu) / 2);
+    top: calc(var(--t0) + var(--sy) * var(--span));
+    width: calc(var(--sw) * var(--cu));
+    transform: translate3d(0, calc(var(--hp, 0) * (1.4 - var(--sy)) * -26vh), 0) rotate(var(--sr));
+    animation-name: bob-s;
+  }
+}
+@keyframes bob-s { from { translate: 0 -0.3rem; } to { translate: 0 0.3rem; } }
+
 @media (prefers-reduced-motion: reduce) {
   .rise { opacity: 1; transform: none; }
+  .g-scene .float[style*="--sy"] { animation: none; }
 }

@@ -66,6 +66,19 @@ a.btn:active, .store-badge:active { transform: scale(0.97); }
   .g-scene { inset: 0 0 auto 0; height: 64%; }
 }
 
+/* Phones: the words start 1.5rem under the handset, which is 2.094 times as tall as it is wide since its screen took the
+   films' own shape (kk.css); game.css still reckons with the older, taller frame */
+@media (max-width: 860px) {
+  .g-copy { padding-top: calc(9.6rem + min(52vw, 230px) * 2.094 + 1.5rem); }
+}
+
+/* Screens: a screen box has its picture's own shape (an iPhone's screen), so a screenshot fills it edge to edge with
+   nothing cut off at the sides, as in the hero handset (kk.css). The level strip's screens keep that height too: a
+   stretched row made the ones beside a lower screen taller and narrower, which cut a sixth off their sides. */
+.beat .shot, .strip figure { aspect-ratio: auto; }
+.beat .shot img, .strip img { display: block; height: auto; }
+.strip { align-items: flex-start; }
+
 /* Phones: every piece stands whole in a column beside the handset, none behind it and none past the screen's edge
    (Mert, 2026-12-11, on Sundae Jam's site: the orange scoop was cut off at the edge; the same held here).
    A piece's phone place, in its style: --side (0 left, 1 right), --sx (its centre across the column, 0-1), --sy (its top,
@@ -77,7 +90,7 @@ a.btn:active, .store-badge:active { transform: scale(0.97); }
   .g-hero {
     --pw: min(52vw, 230px); --col: calc((100% - var(--pw)) / 2);
     --t0: max(9.6rem, 5.6rem + 15.6vw);                            /* the handset's top, or below the name where it reaches lower */
-    --span: calc(9.6rem + var(--pw) * 2.177 - var(--t0));          /* from there to the handset's foot */
+    --span: calc(9.6rem + var(--pw) * 2.094 - var(--t0));          /* from there to the handset's foot (kk.css: 2.094 widths tall) */
     --cu: min(var(--col), var(--span) * 0.2117);                   /* a column's width, kept in proportion to its height */
   }
   .g-scene .float[style*="--sy"] {

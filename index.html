@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Crab Siege: Island Defense</title>
-<meta name="description" content="Build towers, gates and cannons and hold your island cove against waves of crabs and a crowned King Crab: an island-defense game for iPhone. Free on the App Store.">
+<meta name="description" content="Stack coins on your captain's back, raise towers in the sand and hold the gate against waves of crabs and the King Crab. A free island-defense game for iPhone.">
 <meta name="apple-itunes-app" content="app-id=6828224819">
 <meta name="theme-color" content="#0a1a20">
 <link rel="canonical" href="https://crabsiege.kettlekite.com/">
@@ -12,8 +12,11 @@
 <meta property="og:url" content="https://crabsiege.kettlekite.com/">
 <meta property="og:site_name" content="Kettlekite">
 <meta property="og:title" content="Crab Siege: Island Defense">
-<meta property="og:description" content="Chop, build and hold the cove: an island-defense game for iPhone. Free on the App Store.">
-<meta property="og:image" content="https://crabsiege.kettlekite.com/assets/media/og.jpg">
+<meta property="og:description" content="Stack coins, raise towers, hold the gate: an island-defense game for iPhone. Free on the App Store.">
+<meta property="og:image" content="https://crabsiege.kettlekite.com/assets/media/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crab Siege: a phone showing the captain with a stack of coins on a tower's square, between the King Crab and four other crabs.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/icon-96.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
@@ -29,24 +32,22 @@
   "@type": ["VideoGame", "MobileApplication"],
   "name": "Crab Siege: Island Defense",
   "alternateName": "Crab Siege",
-  "description": "Chop, build and hold the cove: an island-defense game for iPhone, with a King Crab at the end of every island.",
+  "description": "Stack coins, raise towers and hold the gate: an island-defense game for iPhone, with a King Crab at the end of every island.",
   "url": "https://crabsiege.kettlekite.com/",
-  "image": "https://crabsiege.kettlekite.com/assets/media/og.jpg",
+  "image": "https://crabsiege.kettlekite.com/assets/media/share.jpg",
   "applicationCategory": "GameApplication",
   "genre": ["Strategy", "Casual"],
   "gamePlatform": "iPhone",
   "operatingSystem": "iOS 15.0 or later",
   "contentRating": "9+",
   "datePublished": "2026-12-10",
-  "softwareVersion": "1.0.0",
+  "softwareVersion": "1.0.1",
   "installUrl": "https://apps.apple.com/app/id6828224819",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://apps.apple.com/app/id6828224819" },
   "publisher": { "@type": "Organization", "name": "Kettlekite", "url": "https://kettlekite.com" }
 }
 </script>
 <style>
-  /* the game's captures already carry the Dynamic Island, so the frame draws none of its own */
-  .phone::before { display: none; }
   /* the crabs: six kinds, each with the line the game itself shows for it */
   .crabs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 2rem); }
   .crab { display: grid; grid-template-rows: auto auto 1fr; padding: clamp(1.2rem, 2.4vw, 2rem); border-radius: 28px; background: radial-gradient(120% 90% at 100% 0%, var(--sister-tint), transparent 65%), rgba(244, 235, 221, 0.03); box-shadow: inset 0 0 0 1px var(--line); }
@@ -56,6 +57,8 @@
   /* the defences: cut-outs over a soft glow, like the crabs, rather than bright squares */
   .trick { background: radial-gradient(70% 55% at 50% 30%, var(--tint), transparent 72%), rgba(244, 235, 221, 0.03); }
   .trick img { aspect-ratio: 16 / 10; object-fit: contain; padding: clamp(1.4rem, 3vw, 2.6rem) clamp(1.4rem, 3vw, 2.6rem) 0; filter: drop-shadow(0 22px 24px rgba(0, 0, 0, 0.4)); }
+  /* four cards, two by two; one column on phones (game.css) */
+  @media (min-width: 861px) { .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   /* two sister games in one block */
   .sisters { display: grid; gap: 1rem; margin: clamp(5rem, 11vw, 9rem) 0 clamp(4rem, 8vw, 6rem); }
   .sisters .sister { margin: 0; }
@@ -94,10 +97,10 @@
       <img class="float" src="/assets/media/crabs/swarm.webp" width="420" height="298" alt="" style="--x:75%;--y:60%;--w:7%;--d:1.2;--r:18deg">
       <img class="float" src="/assets/media/crabs/crab.webp" width="420" height="300" alt="" style="--x:90%;--y:48%;--w:6%;--d:0.6;--r:-20deg">
     </div>
-    <div class="g-device"><div class="phone"><video src="/assets/media/demo.mp4" poster="/assets/media/demo-poster.jpg" width="496" height="1078" autoplay muted loop playsinline preload="metadata" aria-label="Stage 10 of Crab Siege being played: the King Crab comes up the road with his crowd, and the captain and the towers stop him at the gate."></video></div></div>
+    <div class="g-device"><div class="phone"><video src="/assets/media/film.mp4" poster="/assets/media/film-poster.jpg" width="496" height="1078" autoplay muted loop playsinline preload="metadata" aria-label="Crab Siege being played: coins stack up on the captain's back and pour into a tower, the gate holds a wave of crabs, and the King Crab is beaten at the gate."></video></div></div>
     <div class="g-copy wrap">
       <div>
-        <p class="g-lede">Chop, build and hold the cove.</p>
+        <p class="g-lede">Stack coins, raise towers, hold the gate.</p>
         <p class="g-sub">A free island-defense game for iPhone.</p>
       </div>
       <div class="g-cta">
@@ -114,19 +117,19 @@
       <p>Drag anywhere to run, and the rest happens on its own: the captain chops, collects and swings.</p>
     </div>
     <ol class="beats">
-      <li class="beat rise" style="--tilt:-2deg"><div class="shot"><img src="/assets/media/build.jpg" width="660" height="1435" alt="Stage 22: the captain standing on the gate's square between two watchtowers, with a cannon square below and a fish seller at work." loading="lazy"></div>
-        <h3>Build where it says</h3><p>Stand still on a priced square and what you carry pours in. A watchtower, a gate or a cannon pops up.</p></li>
-      <li class="beat rise" style="--tilt:1.5deg"><div class="shot"><img src="/assets/media/wild.jpg" width="660" height="1435" alt="Stage 22 before the first wave: the captain out in the grass past the fence, fighting the crabs of a nest." loading="lazy"></div>
-        <h3>Head out past the fence</h3><p>Palms, gold rocks and crab nests wait outside the camp. A nest pays in sailors or a sharper cutlass, and lost islanders you walk home go to work for you.</p></li>
-      <li class="beat rise" style="--tilt:-1deg"><div class="shot"><img src="/assets/media/hold.jpg" width="660" height="1435" alt="Stage 22, wave 4 of 5: 56 crabs on the road, archers on two watchtowers and the captain fighting at the gate." loading="lazy"></div>
-        <h3>Hold the gate</h3><p>Crabs march up the road in waves. Archers shoot from the towers and the captain swings at the gate. Clear the last wave, for up to three stars.</p></li>
+      <li class="beat rise" style="--tilt:-2deg"><div class="shot"><img src="/assets/media/stack.webp" width="660" height="1435" alt="Stage 16: the captain on a tower's square with a tall stack of coins, and squares for a cannon and new land waiting beside the fence." loading="lazy"></div>
+        <h3>Stack it, then build</h3><p>Palm logs, gold and the coins crabs drop pile up on the captain's back. Stand on a priced square and the stack pours in until a tower, a gate or a cannon rises.</p></li>
+      <li class="beat rise" style="--tilt:1.5deg"><div class="shot"><img src="/assets/media/gate-wave.webp" width="660" height="1435" alt="Stage 16, wave 4 of 5: 42 crabs on the road, archers on two watchtowers and the captain fighting at the gate." loading="lazy"></div>
+        <h3>Hold the gate</h3><p>Crabs march up the road in waves. Archers shoot from the towers, cannons hit the crowd and the captain swings at the gate. Clear the last wave for up to three stars.</p></li>
+      <li class="beat rise" style="--tilt:-1deg"><div class="shot"><img src="/assets/media/king.webp" width="660" height="1435" alt="Stage 10, the boss wave: the King Crab at the gate taking a hit from the towers, with the captain below him." loading="lazy"></div>
+        <h3>Beat the King Crab</h3><p>Ten stages make an island, and the King Crab waits at the end of each one. Beat him the first time and the island's Sea Chest opens.</p></li>
     </ol>
   </section>
 
   <section class="g-section wrap" id="crabs" aria-labelledby="crabs-title">
     <div class="g-head rise">
       <h2 id="crabs-title">Every crab has its answer.</h2>
-      <p>From stage 8, every stage tells you who is coming, so you know what to build first. Ten stages make an island, and each island ends with the King Crab.</p>
+      <p>From stage 8, every stage tells you who is coming and what stops them, so you know what to build first.</p>
     </div>
     <ul class="crabs">
       <li class="crab rise"><img src="/assets/media/crabs/leaper.webp" width="420" height="379" alt="" loading="lazy"><h3>Leapers</h3><p>They jump the gate. A Gate Net stops them.</p></li>
@@ -145,7 +148,7 @@
     </div>
     <div class="tricks">
       <article class="trick rise"><img src="/assets/media/watchtower.webp" alt="A bamboo watchtower with a lookout on its platform." width="387" height="560" loading="lazy">
-        <div><h3>Watchtowers</h3><p>Sailors shoot from the platform. Upgrade one and you choose: three archers for a crowd, or one gun that cracks shells.</p></div></article>
+        <div><h3>Watchtowers</h3><p>Sailors shoot from the platform. Upgrade one and you choose: three archers for a crowd, or a musket that cracks shells.</p></div></article>
       <article class="trick rise"><img src="/assets/media/cannon.webp" alt="A round stone tower with a black cannon on top." width="490" height="560" loading="lazy">
         <div><h3>Cannons</h3><p>A cannon hits a whole crowd at once, so it earns its place where the crabs bunch up.</p></div></article>
       <article class="trick rise"><img src="/assets/media/gate.webp" alt="A bamboo gate with a thatched top." width="700" height="551" loading="lazy">
@@ -162,11 +165,13 @@
     </div>
     <div class="shelf">
       <section class="rise" aria-labelledby="more-strong"><h3 id="more-strong">Get stronger</h3>
-        <p>Clear stages to unlock permanent captain perks. Tap Rally and every tower shoots twice as fast for eight seconds, or call a Cannon Barrage or a Coconut Rush when a wave gets wild.</p></section>
-      <section class="rise" aria-labelledby="more-grow"><h3 id="more-grow">Grow the cove</h3>
+        <p>Clear stages for permanent captain perks, and beat the guards of a crab nest for sailors or a sharper cutlass. Tap Rally and every tower and cannon fires twice as fast for eight seconds, or call a Cannon Barrage or a Coconut Rush when a wave gets heavy.</p></section>
+      <section class="rise" aria-labelledby="more-grow"><h3 id="more-grow">Grow the camp</h3>
         <p>Dig a gold mine and open a fish grill: villagers queue up and pay in coins. Bring home a lost miner, fish seller or lumberjack to work while you fight, and open new land when the camp gets tight.</p></section>
+      <section class="rise" aria-labelledby="more-home"><h3 id="more-home">Raise your Home Cove</h3>
+        <p>Between stages you are home, on the captain's own beach. Each of the first six islands you clear raises a landmark there, from a flag pole to a ship's bell, and the dock board holds three Harbour Orders a day.</p></section>
       <section class="rise" aria-labelledby="more-back"><h3 id="more-back">Come back each day</h3>
-        <p>The Daily Find washes something up every day, and the Tiki Streak pays for first-try wins. Every star is a Treasure Pass ticket and a knot in the Reef Regatta, and the crabs you beat in a win add up in the Tide Tally.</p></section>
+        <p>The Daily Find washes something up every day, and a missed day costs nothing. Every star is a Treasure Pass ticket and a knot in the Reef Regatta, first-try wins in a row pay free boosters on the Tiki Streak, and from stage 24 weekend wins earn shovels for the Shipwreck Dig.</p></section>
     </div>
   </section>
 

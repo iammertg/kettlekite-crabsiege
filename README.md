@@ -1,6 +1,6 @@
 # crabsiege.kettlekite.com
 
-Site for Crab Siege: Island Defense, a Kettlekite game. Served by GitHub Pages from `main` (domain in `CNAME`).
+Site for Crab Siege: Tower Defense, a Kettlekite game. Served by GitHub Pages from `main` (domain in `CNAME`).
 
 - `/` product page, `/support`, `/privacy`, `/terms` (the URLs App Store Connect uses).
 - `assets/kk.css`, `game.css`, `game.js`, `kite.svg` and `assets/fonts/` are copied from `kettlekite-site` (`scripts/sync-shared.sh`); edit them there. `assets/theme.css` holds this game's colours.
